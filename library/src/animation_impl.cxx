@@ -295,7 +295,7 @@ animation::Direction animation_impl::getDirection()
 }
 
 //----------------------------------------------------------------------------
-double animation_impl::getDeltaTime()
+double animation_impl::getDeltaTime() const
 {
   return this->Internals->DeltaTime;
 }
@@ -840,7 +840,7 @@ void animation_impl::PrepareForAnimationIndices()
 }
 
 //----------------------------------------------------------------------------
-std::optional<double> animation_impl::GetCurrentTime() const
+std::optional<double> animation_impl::getCurrentTime() const
 {
   return this->Internals->CurrentTime;
 }
